@@ -1,0 +1,15 @@
+name: PiCreative
+version: '${project.version}'
+main: pi6.f1xal.ru.PiCreative
+api-version: '1.21'
+author: f1xal
+description: Ограниченный креатив
+commands:
+  picreative:
+    usage: /picreative
+    permission: picreative.admin
+permissions:
+  picreative.limited:
+    default: false
+  picreative.admin:
+    default: op
